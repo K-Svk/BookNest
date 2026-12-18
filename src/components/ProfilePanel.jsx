@@ -13,8 +13,7 @@ import {
 } from "lucide-react";
 
 import "./ProfilePanel.css";
-
-const API_URL = "http://localhost:5000/api";
+import { API_URL } from "../services/api";
 
 const DEFAULT_PROFILE_PICTURE =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23eee5d8'/%3E%3Cellipse cx='100' cy='108' rx='65' ry='58' fill='%23c49b7a'/%3E%3Cpath d='M45 75 L42 30 L78 55 Q100 47 122 55 L158 30 L155 75' fill='%23c49b7a'/%3E%3Cellipse cx='76' cy='102' rx='7' ry='9' fill='%23302b27'/%3E%3Cellipse cx='124' cy='102' rx='7' ry='9' fill='%23302b27'/%3E%3Cpath d='M94 119 Q100 124 106 119' fill='none' stroke='%23302b27' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M62 120 L25 114 M62 128 L24 133 M138 120 L175 114 M138 128 L176 133' stroke='%23302b27' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E";

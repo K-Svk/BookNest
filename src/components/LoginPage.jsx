@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import "./Onboarding.css";
-
-const API_URL = "http://localhost:5000/api";
+import { API_URL } from "../services/api";
 
 export default function LoginPage({ onComplete }) {
   const [isRegistering, setIsRegistering] =

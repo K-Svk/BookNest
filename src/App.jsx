@@ -1,5 +1,5 @@
 import ProfilePanel from "./components/ProfilePanel";
-import { api } from "./services/api";
+import { api, API_URL } from "./services/api";
 import React, { useEffect, useMemo, useState } from "react";
 import Topbar from "./components/Topbar";
 import BookCard from "./components/BookCard";
@@ -275,7 +275,7 @@ export default function App() {
         }
 
         const meResponse = await fetch(
-          "http://localhost:5000/api/auth/me",
+          `${API_URL}/auth/me`,
           {
             method: "GET",
             headers: {
@@ -298,7 +298,7 @@ export default function App() {
         }
 
         const updateResponse = await fetch(
-          "http://localhost:5000/api/auth/profile",
+          `${API_URL}/auth/profile`,
           {
             method: "PUT",
             headers: {
@@ -658,7 +658,7 @@ export default function App() {
           : {};
 
         const response = await fetch(
-          "http://localhost:5000/api/auth/profile",
+          `${API_URL}/auth/profile`,
           {
             method: "PUT",
             headers: {
@@ -732,7 +732,7 @@ export default function App() {
           : {};
 
         const response = await fetch(
-          "http://localhost:5000/api/auth/profile",
+          `${API_URL}/auth/profile`,
           {
             method: "PUT",
             headers: {
